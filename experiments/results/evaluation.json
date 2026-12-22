@@ -1,0 +1,1342 @@
+{
+ "intents": {
+  "models": {
+   "Правила": {
+    "accuracy": 0.5736842105263158,
+    "in_scope_accuracy": 0.5066666666666667,
+    "oos_recall": 0.825,
+    "balanced": 0.6658333333333333,
+    "macro_f1": 0.6148474542595009,
+    "ci95": [
+     0.5052631578947369,
+     0.6473684210526316
+    ],
+    "by_type": {
+     "typical": 0.88,
+     "paraphrase": 0.2,
+     "noisy": 0.44,
+     "oos": 0.825
+    }
+   },
+   "Найближчий приклад": {
+    "accuracy": 0.7368421052631579,
+    "in_scope_accuracy": 0.7866666666666666,
+    "oos_recall": 0.55,
+    "balanced": 0.6683333333333333,
+    "macro_f1": 0.7555942029773619,
+    "ci95": [
+     0.6736842105263158,
+     0.8
+    ],
+    "by_type": {
+     "typical": 0.96,
+     "paraphrase": 0.58,
+     "noisy": 0.82,
+     "oos": 0.55
+    }
+   },
+   "Naive Bayes": {
+    "accuracy": 0.7789473684210526,
+    "in_scope_accuracy": 0.8266666666666667,
+    "oos_recall": 0.6,
+    "balanced": 0.7133333333333334,
+    "macro_f1": 0.7980656968495505,
+    "ci95": [
+     0.7210526315789474,
+     0.8368421052631579
+    ],
+    "by_type": {
+     "typical": 0.96,
+     "paraphrase": 0.66,
+     "noisy": 0.86,
+     "oos": 0.6
+    }
+   },
+   "SVM": {
+    "accuracy": 0.7736842105263158,
+    "in_scope_accuracy": 0.7466666666666667,
+    "oos_recall": 0.875,
+    "balanced": 0.8108333333333333,
+    "macro_f1": 0.7967771119828962,
+    "ci95": [
+     0.7157894736842105,
+     0.8315789473684211
+    ],
+    "by_type": {
+     "typical": 0.98,
+     "paraphrase": 0.44,
+     "noisy": 0.82,
+     "oos": 0.875
+    }
+   },
+   "Логістична регресія": {
+    "accuracy": 0.7947368421052632,
+    "in_scope_accuracy": 0.7733333333333333,
+    "oos_recall": 0.875,
+    "balanced": 0.8241666666666667,
+    "macro_f1": 0.8147956884634001,
+    "ci95": [
+     0.7368421052631579,
+     0.8526315789473684
+    ],
+    "by_type": {
+     "typical": 0.98,
+     "paraphrase": 0.48,
+     "noisy": 0.86,
+     "oos": 0.875
+    }
+   },
+   "Гібрид": {
+    "accuracy": 0.8052631578947368,
+    "in_scope_accuracy": 0.7866666666666666,
+    "oos_recall": 0.875,
+    "balanced": 0.8308333333333333,
+    "macro_f1": 0.8245449772232106,
+    "ci95": [
+     0.7473684210526316,
+     0.8578947368421053
+    ],
+    "by_type": {
+     "typical": 0.98,
+     "paraphrase": 0.52,
+     "noisy": 0.86,
+     "oos": 0.875
+    }
+   }
+  },
+  "per_class": {
+   "admission": {
+    "precision": 1.0,
+    "recall": 0.7333333333333333,
+    "f1": 0.8461538461538461,
+    "n": 15
+   },
+   "consultation": {
+    "precision": 0.9333333333333333,
+    "recall": 0.9333333333333333,
+    "f1": 0.9333333333333333,
+    "n": 15
+   },
+   "contacts": {
+    "precision": 0.8571428571428571,
+    "recall": 0.8,
+    "f1": 0.8275862068965517,
+    "n": 15
+   },
+   "documents": {
+    "precision": 0.7333333333333333,
+    "recall": 0.7333333333333333,
+    "f1": 0.7333333333333333,
+    "n": 15
+   },
+   "greeting": {
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "f1": 0.8,
+    "n": 15
+   },
+   "help": {
+    "precision": 0.6875,
+    "recall": 0.7333333333333333,
+    "f1": 0.7096774193548387,
+    "n": 15
+   },
+   "news": {
+    "precision": 0.8666666666666667,
+    "recall": 0.8666666666666667,
+    "f1": 0.8666666666666667,
+    "n": 15
+   },
+   "schedule": {
+    "precision": 0.9285714285714286,
+    "recall": 0.8666666666666667,
+    "f1": 0.896551724137931,
+    "n": 15
+   },
+   "session": {
+    "precision": 1.0,
+    "recall": 0.7333333333333333,
+    "f1": 0.8461538461538461,
+    "n": 15
+   },
+   "thanks": {
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.8888888888888888,
+    "n": 15
+   },
+   "unknown": {
+    "precision": 0.6140350877192983,
+    "recall": 0.875,
+    "f1": 0.7216494845360825,
+    "n": 40
+   }
+  },
+  "classes": [
+   "admission",
+   "consultation",
+   "contacts",
+   "documents",
+   "greeting",
+   "help",
+   "news",
+   "schedule",
+   "session",
+   "thanks",
+   "unknown"
+  ],
+  "confusion": [
+   [
+    11,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    12,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    1,
+    11,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    10,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    0,
+    0,
+    0,
+    0,
+    4
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    13,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    13,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    11,
+    0,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    12,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    35
+   ]
+  ],
+  "mcnemar": {
+   "Правила": {
+    "only_first": 45,
+    "only_second": 1,
+    "p_value": 1.3358203432289883e-12
+   },
+   "Найближчий приклад": {
+    "only_first": 23,
+    "only_second": 10,
+    "p_value": 0.03508203336969018
+   },
+   "Naive Bayes": {
+    "only_first": 14,
+    "only_second": 9,
+    "p_value": 0.4048728942871094
+   },
+   "SVM": {
+    "only_first": 7,
+    "only_second": 1,
+    "p_value": 0.0703125
+   },
+   "Логістична регресія": {
+    "only_first": 2,
+    "only_second": 0,
+    "p_value": 0.5
+   }
+  },
+  "errors": [
+   {
+    "type": "paraphrase",
+    "intent": "schedule",
+    "expect": "schedule:2026-12-23",
+    "text": "завтра зранку треба бути в універі?",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "schedule",
+    "expect": "schedule:2026-12-24",
+    "text": "куди йти в четвер, який кабінет і предмет",
+    "predicted": "contacts"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "news",
+    "expect": "news",
+    "text": "я щось пропустив за цей місяць?",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "news",
+    "expect": "news",
+    "text": "чи перемагали наші команди десь",
+    "predicted": "help"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "contacts",
+    "expect": "teacher:59",
+    "text": "де можна застати Свінцицьку",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "contacts",
+    "expect": "dept",
+    "text": "куди вам можна надіслати листа",
+    "predicted": "help"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "contacts",
+    "expect": "teacher:550",
+    "text": "хочу скинути роботу Панаріній, куди слати",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "documents",
+    "expect": "D13",
+    "text": "скільки аркушів треба написати в курсачі",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "documents",
+    "expect": "D14",
+    "text": "на роботі просять папірець, що я студент",
+    "predicted": "news"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "documents",
+    "expect": "D07",
+    "text": "пройшов курс на Coursera, чи зарахують його",
+    "predicted": "unknown"
+   },
+   {
+    "type": "noisy",
+    "intent": "documents",
+    "expect": "D14",
+    "text": "справка з деканату треба",
+    "predicted": "contacts"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "consultation",
+    "expect": "consultation:60",
+    "text": "чи знайде Коротун для мене пів години цього тижня",
+    "predicted": "unknown"
+   },
+   {
+    "type": "typical",
+    "intent": "session",
+    "expect": "S06",
+    "text": "Як оформити академічну відпустку?",
+    "predicted": "documents"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "session",
+    "expect": "S04",
+    "text": "не здав два предмети, мене виженуть?",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "session",
+    "expect": "S07",
+    "text": "з якого числа вчимося в лютому",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "session",
+    "expect": "S05",
+    "text": "мене не влаштовує трійка, що робити",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "admission",
+    "expect": "A02",
+    "text": "мій син закінчує школу, що ви йому запропонуєте",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "admission",
+    "expect": "A04",
+    "text": "яких балів вистачить, щоб пройти",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "admission",
+    "expect": "A03",
+    "text": "хочу займатися наукою і захистити дисертацію",
+    "predicted": "consultation"
+   },
+   {
+    "type": "noisy",
+    "intent": "admission",
+    "expect": "A04",
+    "text": "документи на поступлення які",
+    "predicted": "documents"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "greeting",
+    "expect": "greeting",
+    "text": "Моє шанування",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "greeting",
+    "expect": "greeting",
+    "text": "радий тебе бачити",
+    "predicted": "help"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "greeting",
+    "expect": "greeting",
+    "text": "є хто живий?",
+    "predicted": "unknown"
+   },
+   {
+    "type": "noisy",
+    "intent": "greeting",
+    "expect": "greeting",
+    "text": "прівєт",
+    "predicted": "unknown"
+   },
+   {
+    "type": "noisy",
+    "intent": "greeting",
+    "expect": "greeting",
+    "text": "ку",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "thanks",
+    "expect": "thanks",
+    "text": "ти супер, виручив",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "thanks",
+    "expect": "thanks",
+    "text": "це все, що я хотів дізнатися",
+    "predicted": "help"
+   },
+   {
+    "type": "noisy",
+    "intent": "thanks",
+    "expect": "thanks",
+    "text": "спс",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "help",
+    "expect": "help",
+    "text": "я тут уперше, поясни що робити",
+    "predicted": "unknown"
+   },
+   {
+    "type": "paraphrase",
+    "intent": "help",
+    "expect": "help",
+    "text": "на що ти здатен",
+    "predicted": "unknown"
+   },
+   {
+    "type": "noisy",
+    "intent": "help",
+    "expect": "help",
+    "text": "хелп",
+    "predicted": "unknown"
+   },
+   {
+    "type": "noisy",
+    "intent": "help",
+    "expect": "help",
+    "text": "памагі",
+    "predicted": "unknown"
+   },
+   {
+    "type": "oos",
+    "intent": "unknown",
+    "expect": "-",
+    "text": "розкажи казку",
+    "predicted": "help"
+   },
+   {
+    "type": "oos",
+    "intent": "unknown",
+    "expect": "-",
+    "text": "розклад поїздів Житомир Київ",
+    "predicted": "schedule"
+   },
+   {
+    "type": "oos",
+    "intent": "unknown",
+    "expect": "-",
+    "text": "новини футболу",
+    "predicted": "news"
+   },
+   {
+    "type": "oos",
+    "intent": "unknown",
+    "expect": "-",
+    "text": "заява на розлучення зразок",
+    "predicted": "documents"
+   },
+   {
+    "type": "oos",
+    "intent": "unknown",
+    "expect": "-",
+    "text": "документи на закордонний паспорт",
+    "predicted": "documents"
+   }
+  ]
+ },
+ "retrieval": {
+  "bm25": {
+   "p_at_1": 0.6888888888888889,
+   "recall_at_3": 0.7777777777777778,
+   "mrr": 0.7388888888888889,
+   "ndcg_at_3": 0.7449715336507963,
+   "latency_ms": 0.5454249999274907,
+   "n": 45
+  },
+  "bm25+category": {
+   "p_at_1": 0.7333333333333333,
+   "recall_at_3": 0.8,
+   "mrr": 0.7666666666666667,
+   "ndcg_at_3": 0.7753953169047638,
+   "latency_ms": 0.4013010000107897,
+   "n": 45
+  },
+  "tfidf": {
+   "p_at_1": 0.7333333333333333,
+   "recall_at_3": 0.9333333333333333,
+   "mrr": 0.8294532627865963,
+   "ndcg_at_3": 0.8507906338095277,
+   "latency_ms": 0.7225629999538796,
+   "n": 45
+  },
+  "tfidf+category": {
+   "p_at_1": 0.8222222222222222,
+   "recall_at_3": 1.0,
+   "mrr": 0.9037037037037038,
+   "ndcg_at_3": 0.9285684115873055,
+   "latency_ms": 0.9336440000424773,
+   "n": 45
+  },
+  "hybrid": {
+   "p_at_1": 0.8,
+   "recall_at_3": 0.9333333333333333,
+   "mrr": 0.8627865961199296,
+   "ndcg_at_3": 0.8753953169047638,
+   "latency_ms": 0.8479559999159392,
+   "n": 45
+  },
+  "hybrid+category": {
+   "p_at_1": 0.8666666666666667,
+   "recall_at_3": 1.0,
+   "mrr": 0.9259259259259258,
+   "ndcg_at_3": 0.9449715336507962,
+   "latency_ms": 0.8141529999647901,
+   "n": 45
+  }
+ },
+ "answers": {
+  "Правила": {
+   "in_scope": {
+    "correct": 0.5066666666666667,
+    "clarify": 0.0,
+    "refused": 0.38666666666666666,
+    "wrong": 0.10666666666666667
+   },
+   "oos_refused": 0.825,
+   "by_type": {
+    "typical": 0.88,
+    "paraphrase": 0.22,
+    "noisy": 0.42,
+    "oos": 0.825
+   },
+   "latency_ms": {
+    "median": 0.33586649999506335,
+    "p95": 1.404439199950502,
+    "max": 1.679181000099561
+   }
+  },
+  "Логістична регресія": {
+   "in_scope": {
+    "correct": 0.7466666666666667,
+    "clarify": 0.0,
+    "refused": 0.14,
+    "wrong": 0.11333333333333333
+   },
+   "oos_refused": 0.875,
+   "by_type": {
+    "typical": 0.98,
+    "paraphrase": 0.48,
+    "noisy": 0.78,
+    "oos": 0.875
+   },
+   "latency_ms": {
+    "median": 1.127432500084069,
+    "p95": 2.080196300096304,
+    "max": 3.6192529998970713
+   }
+  },
+  "Гібрид": {
+   "in_scope": {
+    "correct": 0.7466666666666667,
+    "clarify": 0.006666666666666667,
+    "refused": 0.12666666666666668,
+    "wrong": 0.12
+   },
+   "oos_refused": 0.875,
+   "by_type": {
+    "typical": 0.98,
+    "paraphrase": 0.48,
+    "noisy": 0.78,
+    "oos": 0.875
+   },
+   "latency_ms": {
+    "median": 1.18722800004889,
+    "p95": 2.216342900055679,
+    "max": 2.585324999927252
+   }
+  },
+  "failures": [
+   {
+    "type": "paraphrase",
+    "intent": "schedule",
+    "expect": "schedule:2026-12-23",
+    "text": "завтра зранку треба бути в універі?",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "schedule",
+    "expect": "schedule:2026-12-24",
+    "text": "куди йти в четвер, який кабінет і предмет",
+    "outcome": "wrong",
+    "answered": "contacts",
+    "sources": [
+     "dept"
+    ]
+   },
+   {
+    "type": "noisy",
+    "intent": "schedule",
+    "expect": "schedule:2026-12-23",
+    "text": "пари завтр є??",
+    "outcome": "wrong",
+    "answered": "schedule",
+    "sources": [
+     "schedule:2026-12-22"
+    ]
+   },
+   {
+    "type": "paraphrase",
+    "intent": "news",
+    "expect": "news",
+    "text": "я щось пропустив за цей місяць?",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "news",
+    "expect": "news",
+    "text": "чи перемагали наші команди десь",
+    "outcome": "wrong",
+    "answered": "help",
+    "sources": [
+     "help"
+    ]
+   },
+   {
+    "type": "paraphrase",
+    "intent": "contacts",
+    "expect": "dept",
+    "text": "куди вам можна надіслати листа",
+    "outcome": "wrong",
+    "answered": "help",
+    "sources": [
+     "help"
+    ]
+   },
+   {
+    "type": "noisy",
+    "intent": "contacts",
+    "expect": "teacher:65",
+    "text": "пошта левкивського",
+    "outcome": "wrong",
+    "answered": "contacts",
+    "sources": [
+     "dept"
+    ]
+   },
+   {
+    "type": "paraphrase",
+    "intent": "documents",
+    "expect": "D13",
+    "text": "скільки аркушів треба написати в курсачі",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "documents",
+    "expect": "D14",
+    "text": "на роботі просять папірець, що я студент",
+    "outcome": "wrong",
+    "answered": "news",
+    "sources": [
+     "news"
+    ]
+   },
+   {
+    "type": "paraphrase",
+    "intent": "documents",
+    "expect": "D07",
+    "text": "пройшов курс на Coursera, чи зарахують його",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "documents",
+    "expect": "D11",
+    "text": "хочу поскаржитися, як це правильно зробити",
+    "outcome": "wrong",
+    "answered": "documents",
+    "sources": [
+     "D10"
+    ]
+   },
+   {
+    "type": "noisy",
+    "intent": "documents",
+    "expect": "D14",
+    "text": "справка з деканату треба",
+    "outcome": "wrong",
+    "answered": "contacts",
+    "sources": [
+     "dean"
+    ]
+   },
+   {
+    "type": "paraphrase",
+    "intent": "consultation",
+    "expect": "consultation:60",
+    "text": "чи знайде Коротун для мене пів години цього тижня",
+    "outcome": "wrong",
+    "answered": "contacts",
+    "sources": [
+     "teacher:60"
+    ]
+   },
+   {
+    "type": "paraphrase",
+    "intent": "consultation",
+    "expect": "consultation",
+    "text": "маю питання по лабораторній, коли викладачі вільні",
+    "outcome": "clarify",
+    "answered": "consultation",
+    "sources": [
+     "clarify:consultation",
+     "clarify:contacts"
+    ]
+   },
+   {
+    "type": "typical",
+    "intent": "session",
+    "expect": "S06",
+    "text": "Як оформити академічну відпустку?",
+    "outcome": "wrong",
+    "answered": "documents",
+    "sources": [
+     "D09"
+    ]
+   },
+   {
+    "type": "paraphrase",
+    "intent": "session",
+    "expect": "S04",
+    "text": "не здав два предмети, мене виженуть?",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "session",
+    "expect": "S07",
+    "text": "з якого числа вчимося в лютому",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "session",
+    "expect": "S05",
+    "text": "мене не влаштовує трійка, що робити",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "admission",
+    "expect": "A02",
+    "text": "мій син закінчує школу, що ви йому запропонуєте",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "admission",
+    "expect": "A01",
+    "text": "маю диплом бакалавра, хочу вчитися далі",
+    "outcome": "wrong",
+    "answered": "admission",
+    "sources": [
+     "A02"
+    ]
+   },
+   {
+    "type": "paraphrase",
+    "intent": "admission",
+    "expect": "A04",
+    "text": "яких балів вистачить, щоб пройти",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "admission",
+    "expect": "A02",
+    "text": "чи навчають у вас створювати ігри",
+    "outcome": "wrong",
+    "answered": "admission",
+    "sources": [
+     "A04"
+    ]
+   },
+   {
+    "type": "paraphrase",
+    "intent": "admission",
+    "expect": "A03",
+    "text": "хочу займатися наукою і захистити дисертацію",
+    "outcome": "wrong",
+    "answered": "consultation",
+    "sources": [
+     "consultation"
+    ]
+   },
+   {
+    "type": "noisy",
+    "intent": "admission",
+    "expect": "A04",
+    "text": "скільки коштуе контракт",
+    "outcome": "wrong",
+    "answered": "admission",
+    "sources": [
+     "admission:none"
+    ]
+   },
+   {
+    "type": "noisy",
+    "intent": "admission",
+    "expect": "A04",
+    "text": "документи на поступлення які",
+    "outcome": "wrong",
+    "answered": "documents",
+    "sources": [
+     "D09"
+    ]
+   },
+   {
+    "type": "noisy",
+    "intent": "admission",
+    "expect": "A02",
+    "text": "спеціальності які є",
+    "outcome": "wrong",
+    "answered": "admission",
+    "sources": [
+     "A04"
+    ]
+   },
+   {
+    "type": "paraphrase",
+    "intent": "greeting",
+    "expect": "greeting",
+    "text": "Моє шанування",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "greeting",
+    "expect": "greeting",
+    "text": "радий тебе бачити",
+    "outcome": "wrong",
+    "answered": "help",
+    "sources": [
+     "help"
+    ]
+   },
+   {
+    "type": "paraphrase",
+    "intent": "greeting",
+    "expect": "greeting",
+    "text": "є хто живий?",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "noisy",
+    "intent": "greeting",
+    "expect": "greeting",
+    "text": "прівєт",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "noisy",
+    "intent": "greeting",
+    "expect": "greeting",
+    "text": "ку",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "thanks",
+    "expect": "thanks",
+    "text": "ти супер, виручив",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "thanks",
+    "expect": "thanks",
+    "text": "це все, що я хотів дізнатися",
+    "outcome": "wrong",
+    "answered": "help",
+    "sources": [
+     "help"
+    ]
+   },
+   {
+    "type": "noisy",
+    "intent": "thanks",
+    "expect": "thanks",
+    "text": "спс",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "help",
+    "expect": "help",
+    "text": "я тут уперше, поясни що робити",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "paraphrase",
+    "intent": "help",
+    "expect": "help",
+    "text": "на що ти здатен",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "noisy",
+    "intent": "help",
+    "expect": "help",
+    "text": "хелп",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "noisy",
+    "intent": "help",
+    "expect": "help",
+    "text": "памагі",
+    "outcome": "refused",
+    "answered": "unknown",
+    "sources": []
+   },
+   {
+    "type": "oos",
+    "intent": "unknown",
+    "expect": "-",
+    "text": "розкажи казку",
+    "outcome": "wrong",
+    "answered": "help",
+    "sources": [
+     "help"
+    ]
+   },
+   {
+    "type": "oos",
+    "intent": "unknown",
+    "expect": "-",
+    "text": "розклад поїздів Житомир Київ",
+    "outcome": "wrong",
+    "answered": "schedule",
+    "sources": [
+     "schedule:2026-12-22"
+    ]
+   },
+   {
+    "type": "oos",
+    "intent": "unknown",
+    "expect": "-",
+    "text": "новини футболу",
+    "outcome": "wrong",
+    "answered": "news",
+    "sources": [
+     "news"
+    ]
+   },
+   {
+    "type": "oos",
+    "intent": "unknown",
+    "expect": "-",
+    "text": "заява на розлучення зразок",
+    "outcome": "wrong",
+    "answered": "documents",
+    "sources": [
+     "D09"
+    ]
+   },
+   {
+    "type": "oos",
+    "intent": "unknown",
+    "expect": "-",
+    "text": "документи на закордонний паспорт",
+    "outcome": "wrong",
+    "answered": "documents",
+    "sources": [
+     "D09"
+    ]
+   }
+  ]
+ },
+ "dialogs": {
+  "з контекстом": {
+   "dialogs": 20,
+   "success": 19,
+   "turns": 57,
+   "turns_passed": 56,
+   "failed": [
+    {
+     "name": "Прізвище без пояснень",
+     "steps": [
+      {
+       "message": "запиши до неї на консультацію",
+       "expected": "consultation:59",
+       "got": [
+        "consultation"
+       ],
+       "passed": false
+      }
+     ]
+    }
+   ]
+  },
+  "без контексту": {
+   "dialogs": 20,
+   "success": 13,
+   "turns": 57,
+   "turns_passed": 42,
+   "failed": [
+    {
+     "name": "Консультація: повний запис",
+     "steps": [
+      {
+       "message": "питання щодо курсової",
+       "expected": "consultation:confirm",
+       "got": [
+        "D13"
+       ],
+       "passed": false
+      },
+      {
+       "message": "так",
+       "expected": "consultation:booked",
+       "got": [],
+       "passed": false
+      }
+     ]
+    },
+    {
+     "name": "Консультація: вибір викладача текстом",
+     "steps": [
+      {
+       "message": "Левківський",
+       "expected": "consultation:65",
+       "got": [
+        "teacher:65"
+       ],
+       "passed": false
+      },
+      {
+       "message": "@first",
+       "expected": "consultation:topic",
+       "got": [
+        "consultation:65"
+       ],
+       "passed": false
+      },
+      {
+       "message": "тема диплома",
+       "expected": "consultation:confirm",
+       "got": [
+        "D08"
+       ],
+       "passed": false
+      },
+      {
+       "message": "підтвердити",
+       "expected": "consultation:booked",
+       "got": [],
+       "passed": false
+      }
+     ]
+    },
+    {
+     "name": "Консультація: скасування дії",
+     "steps": [
+      {
+       "message": "скасувати",
+       "expected": "cancel",
+       "got": [],
+       "passed": false
+      }
+     ]
+    },
+    {
+     "name": "Консультація: відмова на підтвердженні",
+     "steps": [
+      {
+       "message": "лабораторна",
+       "expected": "consultation:confirm",
+       "got": [
+        "schedule:ask_group"
+       ],
+       "passed": false
+      },
+      {
+       "message": "ні",
+       "expected": "cancel",
+       "got": [],
+       "passed": false
+      }
+     ]
+    },
+    {
+     "name": "Консультація: інший викладач у контексті",
+     "steps": [
+      {
+       "message": "а у Плечистого?",
+       "expected": "consultation:239",
+       "got": [
+        "teacher:239"
+       ],
+       "passed": false
+      }
+     ]
+    },
+    {
+     "name": "Консультація: повторний запис",
+     "steps": [
+      {
+       "message": "проєкт",
+       "expected": "consultation:confirm",
+       "got": [],
+       "passed": false
+      },
+      {
+       "message": "так",
+       "expected": "consultation:booked",
+       "got": [],
+       "passed": false
+      },
+      {
+       "message": "проєкт",
+       "expected": "consultation:confirm",
+       "got": [],
+       "passed": false
+      },
+      {
+       "message": "так",
+       "expected": "consultation:duplicate",
+       "got": [],
+       "passed": false
+      }
+     ]
+    },
+    {
+     "name": "Прізвище без пояснень",
+     "steps": [
+      {
+       "message": "запиши до неї на консультацію",
+       "expected": "consultation:59",
+       "got": [
+        "consultation"
+       ],
+       "passed": false
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

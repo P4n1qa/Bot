@@ -1,0 +1,176 @@
+{
+ "name": "Кафедра комп'ютерних наук",
+ "faculty": "Факультет інформаційно-комп'ютерних технологій",
+ "address": "10005, м. Житомир, вул. Чуднівська, 103",
+ "email": "kkn@ztu.edu.ua",
+ "url": "https://ztu.edu.ua/department/26.html",
+ "dean_office": {
+  "dean": "Нікітчук Тетяна",
+  "phone": "+38 (0412) 24-09-95",
+  "email": "nikitchuk.tetiana@ztu.edu.ua",
+  "room": "328",
+  "url": "https://ztu.edu.ua/department/5.html"
+ },
+ "teachers": [
+  {
+   "id": "65",
+   "name": "Левківський Віталій Леонідович",
+   "position": "завідувач кафедри, доцент",
+   "email": "levkivskyy@ztu.edu.ua",
+   "room": "112",
+   "url": "https://ztu.edu.ua/teacher/65.html"
+  },
+  {
+   "id": "79",
+   "name": "Сугоняк Інна Іванівна",
+   "position": "доцент",
+   "email": "org_sii@ztu.edu.ua",
+   "room": "102а",
+   "url": "https://ztu.edu.ua/teacher/79.html"
+  },
+  {
+   "id": "60",
+   "name": "Коротун Ольга Володимирівна",
+   "position": "доцент",
+   "email": "korotun-o@ztu.edu.ua",
+   "room": "332",
+   "url": "https://ztu.edu.ua/teacher/60.html"
+  },
+  {
+   "id": "59",
+   "name": "Свінцицька Олександра Миколаївна",
+   "position": "доцент",
+   "email": "up_som@ztu.edu.ua",
+   "room": "102а",
+   "url": "https://ztu.edu.ua/teacher/59.html"
+  },
+  {
+   "id": "550",
+   "name": "Панаріна Ірина Володимирівна",
+   "position": "доцент",
+   "email": "kkn_piv@ztu.edu.ua",
+   "room": "102а",
+   "url": "https://ztu.edu.ua/teacher/550.html"
+  },
+  {
+   "id": "239",
+   "name": "Плечистий Дмитро Дмитрович",
+   "position": "доцент, професіонал-практик",
+   "email": "kkn_pdd@ztu.edu.ua",
+   "room": "102а",
+   "url": "https://ztu.edu.ua/teacher/239.html"
+  },
+  {
+   "id": "63",
+   "name": "Марчук Галина Вікторівна",
+   "position": "старший викладач",
+   "email": "pzs_mgv@ztu.edu.ua",
+   "room": "102а",
+   "url": "https://ztu.edu.ua/teacher/63.html"
+  },
+  {
+   "id": "224",
+   "name": "Петросян Руслан Валерікович",
+   "position": "старший викладач",
+   "email": "e-rvs@ztu.edu.ua",
+   "room": "102а",
+   "url": "https://ztu.edu.ua/teacher/224.html"
+  },
+  {
+   "id": "225",
+   "name": "Фуріхата Денис Вікторович",
+   "position": "старший викладач",
+   "email": "kkn_fdv@ztu.edu.ua",
+   "room": "102а",
+   "url": "https://ztu.edu.ua/teacher/225.html"
+  },
+  {
+   "id": "416",
+   "name": "Марчук Дмитро Костянтинович",
+   "position": "старший викладач, професіонал-практик",
+   "email": "kipz_mdk@ztu.edu.ua",
+   "room": "101",
+   "url": "https://ztu.edu.ua/teacher/416.html"
+  },
+  {
+   "id": "424",
+   "name": "Праздніков Олександр Вікторович",
+   "position": "старший викладач, професіонал-практик",
+   "email": "kkn_pov@ztu.edu.ua",
+   "room": "101",
+   "url": "https://ztu.edu.ua/teacher/424.html"
+  },
+  {
+   "id": "426",
+   "name": "Бейрак Дмитро Якович",
+   "position": "старший викладач, професіонал-практик",
+   "email": "kkn_bdya@ztu.edu.ua",
+   "room": "101",
+   "url": "https://ztu.edu.ua/teacher/426.html"
+  },
+  {
+   "id": "427",
+   "name": "Оринчак Андрій",
+   "position": "викладач",
+   "email": null,
+   "room": null,
+   "url": "https://ztu.edu.ua/teacher/427.html"
+  },
+  {
+   "id": "445",
+   "name": "Желізко Віктор",
+   "position": "викладач, професіонал-практик",
+   "email": null,
+   "room": null,
+   "url": "https://ztu.edu.ua/teacher/445.html"
+  },
+  {
+   "id": "446",
+   "name": "Любченко Денис Валеріанович",
+   "position": "викладач, професіонал-практик",
+   "email": "kkn_ldv@ztu.edu.ua",
+   "room": "101",
+   "url": "https://ztu.edu.ua/teacher/446.html"
+  },
+  {
+   "id": "448",
+   "name": "Шемет Дмитро",
+   "position": "викладач, професіонал-практик",
+   "email": null,
+   "room": null,
+   "url": "https://ztu.edu.ua/teacher/448.html"
+  },
+  {
+   "id": "419",
+   "name": "Петросян Арсен",
+   "position": "викладач",
+   "email": null,
+   "room": null,
+   "url": "https://ztu.edu.ua/teacher/419.html"
+  },
+  {
+   "id": "418",
+   "name": "Черняк Ілля Олександрович",
+   "position": "викладач, професіонал-практик",
+   "email": "kkn_chio@ztu.edu.ua",
+   "room": "101",
+   "url": "https://ztu.edu.ua/teacher/418.html"
+  },
+  {
+   "id": "549",
+   "name": "Венгловська Юлія Володимирівна",
+   "position": "викладач",
+   "email": "kkn_vyuv@ztu.edu.ua",
+   "room": "101",
+   "url": "https://ztu.edu.ua/teacher/549.html"
+  },
+  {
+   "id": "577",
+   "name": "Левицький Андрій Андрійович",
+   "position": "викладач",
+   "email": "kkn_laa@ztu.edu.ua",
+   "room": "101",
+   "url": "https://ztu.edu.ua/teacher/577.html"
+  }
+ ]
+}

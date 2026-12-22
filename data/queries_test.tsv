@@ -1,0 +1,191 @@
+type	intent	expect	text
+typical	schedule	schedule:2026-12-23	Які пари завтра?
+typical	schedule	schedule:2026-12-24	розклад на четвер
+typical	schedule	schedule:2026-12-22	що сьогодні по розкладу
+typical	schedule	schedule:week	Покажи розклад занять на весь тиждень
+typical	schedule	schedule:2026-12-28	які заняття у понеділок
+paraphrase	schedule	schedule:2026-12-23	завтра зранку треба бути в універі?
+paraphrase	schedule	schedule:2026-12-24	куди йти в четвер, який кабінет і предмет
+paraphrase	schedule	schedule:2026-12-22	скільки в нас сьогодні лекцій
+paraphrase	schedule	schedule:pairs	о котрій годині закінчується друга пара
+paraphrase	schedule	schedule:2026-12-28	з якого предмета перше заняття в понеділок
+noisy	schedule	schedule:2026-12-23	росклад на завтра
+noisy	schedule	schedule:2026-12-25	шо в пятницю по парам
+noisy	schedule	schedule:2026-12-23	пари завтр є??
+noisy	schedule	schedule:2026-12-23	розклд на середу плз
+noisy	schedule	schedule:week	розклад тиждень Кнм 26 1
+typical	news	news	Які є свіжі новини?
+typical	news	news	що нового на факультеті
+typical	news	news	Покажи останні події кафедри
+typical	news	news	чи були нещодавно вебінари
+typical	news	news	новини університету
+paraphrase	news	news	про що зараз усі говорять на факультеті
+paraphrase	news	news	я щось пропустив за цей місяць?
+paraphrase	news	news	куди можна сходити студенту найближчим часом
+paraphrase	news	news	чи перемагали наші команди десь
+paraphrase	news	news	розкажи, що цікавого відбулося восени
+noisy	news	news	новини кафедри плиз
+noisy	news	news	шо нового
+noisy	news	news	останні новени
+noisy	news	news	анонсы заходив
+noisy	news	news	новыны факультету
+typical	contacts	dept	Який email кафедри?
+typical	contacts	dean	Номер телефону деканату
+typical	contacts	teacher:79	Яка пошта Сугоняк Інни Іванівни?
+typical	contacts	teacher:65	Хто завідує кафедрою?
+typical	contacts	teacher:225	в якому кабінеті Фуріхата
+paraphrase	contacts	teacher:60	як мені написати Коротун
+paraphrase	contacts	teacher:59	де можна застати Свінцицьку
+paraphrase	contacts	dept	куди вам можна надіслати листа
+paraphrase	contacts	dept	за якою адресою ви розташовані
+paraphrase	contacts	teacher:550	хочу скинути роботу Панаріній, куди слати
+noisy	contacts	teacher:65	пошта левкивського
+noisy	contacts	teacher:79	імейл сугоняк
+noisy	contacts	dean	тел деканата
+noisy	contacts	teacher:224	де сидить петросян руслан
+noisy	contacts	dept	контакти кафедри кн
+typical	documents	D13	Які вимоги до оформлення курсової роботи?
+typical	documents	D14	Як отримати довідку про навчання?
+typical	documents	D06	Положення про практику
+typical	documents	D01	Де знайти положення про організацію освітнього процесу?
+typical	documents	D05	документи для переведення на бюджет
+paraphrase	documents	D13	скільки аркушів треба написати в курсачі
+paraphrase	documents	D14	на роботі просять папірець, що я студент
+paraphrase	documents	D07	пройшов курс на Coursera, чи зарахують його
+paraphrase	documents	D04	працюю і не встигаю ходити на пари, як оформити вільне відвідування
+paraphrase	documents	D11	хочу поскаржитися, як це правильно зробити
+noisy	documents	D13	методичка курсова скинь
+noisy	documents	D14	справка з деканату треба
+noisy	documents	D12	статут універу
+noisy	documents	D03	вибіркови дисципліни положеня
+noisy	documents	D09	академична довидка зразок
+typical	consultation	consultation:79	Коли консультація у Сугоняк?
+typical	consultation	consultation:65	Запишіть мене на консультацію до Левківського
+typical	consultation	consultation	графік консультацій викладачів
+typical	consultation	consultation:my	Покажи мої записи на консультації
+typical	consultation	consultation	хочу записатися на консультацію
+paraphrase	consultation	consultation:225	коли можна підійти поговорити до Фуріхати
+paraphrase	consultation	consultation:60	чи знайде Коротун для мене пів години цього тижня
+paraphrase	consultation	consultation	маю питання по лабораторній, коли викладачі вільні
+paraphrase	consultation	consultation	мені б з керівником курсової побачитись
+paraphrase	consultation	consultation:my	я не зможу прийти на зустріч, відміни
+noisy	consultation	consultation	консультацыя коли
+noisy	consultation	consultation:79	запиши до сугоняк
+noisy	consultation	consultation	конс з курсової хочу
+noisy	consultation	consultation:550	консультація панарина
+noisy	consultation	consultation	записатись до препода
+typical	session	S01	Зимова сесія — які дати?
+typical	session	S02	Дати літньої сесії
+typical	session	S03	Коли зимові канікули?
+typical	session	S06	Як оформити академічну відпустку?
+typical	session	S05	Чи можна перескласти екзамен на вищу оцінку?
+paraphrase	session	S04	не здав два предмети, мене виженуть?
+paraphrase	session	S03	до якого числа ми відпочиваємо після Нового року
+paraphrase	session	S06	хочу зробити перерву на рік через здоров'я
+paraphrase	session	S07	з якого числа вчимося в лютому
+paraphrase	session	S05	мене не влаштовує трійка, що робити
+noisy	session	S01	колы сесия
+noisy	session	S04	хвости до коли закрити
+noisy	session	S03	каникули коли
+noisy	session	S05	перездача екзамена
+noisy	session	S01	экзамени в січні дати
+typical	admission	A01	Як вступити до магістратури?
+typical	admission	A04	Як зв'язатися з приймальною комісією?
+typical	admission	A02	Які бакалаврські програми є на кафедрі?
+typical	admission	A03	Вступ до аспірантури
+typical	admission	A04	Де прочитати правила прийому?
+paraphrase	admission	A02	мій син закінчує школу, що ви йому запропонуєте
+paraphrase	admission	A01	маю диплом бакалавра, хочу вчитися далі
+paraphrase	admission	A04	яких балів вистачить, щоб пройти
+paraphrase	admission	A02	чи навчають у вас створювати ігри
+paraphrase	admission	A03	хочу займатися наукою і захистити дисертацію
+noisy	admission	A01	магистратура вступ
+noisy	admission	A04	скільки коштуе контракт
+noisy	admission	A04	документи на поступлення які
+noisy	admission	A02	спеціальності які є
+noisy	admission	A04	приймальна комисія номер
+typical	greeting	greeting	Привіт усім
+typical	greeting	greeting	Доброго дня, шановний боте
+typical	greeting	greeting	вітаю вас
+typical	greeting	greeting	Добрий вечір, є питання
+typical	greeting	greeting	Добрий ранок
+paraphrase	greeting	greeting	Моє шанування
+paraphrase	greeting	greeting	радий тебе бачити
+paraphrase	greeting	greeting	привіт, як ти
+paraphrase	greeting	greeting	хелоу
+paraphrase	greeting	greeting	є хто живий?
+noisy	greeting	greeting	првіт
+noisy	greeting	greeting	добрий дннь
+noisy	greeting	greeting	прівєт
+noisy	greeting	greeting	здраствуйте
+noisy	greeting	greeting	ку
+typical	thanks	thanks	Дякую тобі
+typical	thanks	thanks	Дякую, до побачення
+typical	thanks	thanks	Щиро дякую за відповідь
+typical	thanks	thanks	Ну бувай тоді
+typical	thanks	thanks	спасибі велике
+paraphrase	thanks	thanks	ти супер, виручив
+paraphrase	thanks	thanks	це все, що я хотів дізнатися
+paraphrase	thanks	thanks	вдячний за підказку
+paraphrase	thanks	thanks	гарного вечора, бувайте
+paraphrase	thanks	thanks	окей, зрозумів
+noisy	thanks	thanks	дякуююю
+noisy	thanks	thanks	дякі
+noisy	thanks	thanks	пасиб
+noisy	thanks	thanks	спс
+noisy	thanks	thanks	допобачення
+typical	help	help	Що ти вмієш робити?
+typical	help	help	Мені потрібна допомога з ботом
+typical	help	help	Покажи список команд
+typical	help	help	Як користуватися ботом?
+typical	help	help	які в тебе можливості
+paraphrase	help	help	з якими питаннями до тебе звертатися
+paraphrase	help	help	ти людина чи програма?
+paraphrase	help	help	я тут уперше, поясни що робити
+paraphrase	help	help	не розберуся, куди тиснути
+paraphrase	help	help	на що ти здатен
+noisy	help	help	хелп
+noisy	help	help	шо ти можеш
+noisy	help	help	памагі
+noisy	help	help	команди бота які
+noisy	help	help	інструкцыя
+oos	unknown	-	яка температура надворі
+oos	unknown	-	порекомендуй цікавий серіал
+oos	unknown	-	скільки кілометрів до Києва
+oos	unknown	-	як зварити каву
+oos	unknown	-	хто написав Кобзаря
+oos	unknown	-	коли грає Динамо
+oos	unknown	-	біткоїн зараз росте чи падає
+oos	unknown	-	переклади текст німецькою
+oos	unknown	-	реши задачу з фізики
+oos	unknown	-	напиши за мене реферат
+oos	unknown	-	де поремонтувати телефон
+oos	unknown	-	порадь ресторан на побачення
+oos	unknown	-	як позбутися нежитю
+oos	unknown	-	скільки важить слон
+oos	unknown	-	що таке чорна діра
+oos	unknown	-	купити квартиру в Житомирі
+oos	unknown	-	як доглядати за кактусом
+oos	unknown	-	розкажи казку
+oos	unknown	-	який автомобіль найнадійніший
+oos	unknown	-	де взяти кредит
+oos	unknown	-	як налаштувати роутер
+oos	unknown	-	хто зараз президент Франції
+oos	unknown	-	коли відключать світло
+oos	unknown	-	розклад поїздів Житомир Київ
+oos	unknown	-	новини футболу
+oos	unknown	-	телефон таксі
+oos	unknown	-	рецепт млинців
+oos	unknown	-	заява на розлучення зразок
+oos	unknown	-	запиши мене до стоматолога
+oos	unknown	-	документи на закордонний паспорт
+oos	unknown	-	привабливі пропозиції на авіаквитки
+oos	unknown	-	графік роботи супермаркету
+oos	unknown	-	який сьогодні курс євро
+oos	unknown	-	сеанси в кіно на суботу
+oos	unknown	-	адреса найближчого банку
+oos	unknown	-	асдфгх
+oos	unknown	-	12345
+oos	unknown	-	???
+oos	unknown	-	як зробити селфі
+oos	unknown	-	де дешевше заправитися

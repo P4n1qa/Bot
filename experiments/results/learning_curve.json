@@ -1,0 +1,37 @@
+[
+ {
+  "fraction": 0.2,
+  "examples": 79,
+  "in_scope_accuracy": 0.4647676767676767,
+  "std": 0.022131864046732317,
+  "oos_recall": 0.9244444444444445
+ },
+ {
+  "fraction": 0.4,
+  "examples": 159,
+  "in_scope_accuracy": 0.6077171717171718,
+  "std": 0.0721226834017939,
+  "oos_recall": 0.8933333333333333
+ },
+ {
+  "fraction": 0.6,
+  "examples": 238,
+  "in_scope_accuracy": 0.6559393939393939,
+  "std": 0.04452554583855431,
+  "oos_recall": 0.9022222222222223
+ },
+ {
+  "fraction": 0.8,
+  "examples": 318,
+  "in_scope_accuracy": 0.6982828282828283,
+  "std": 0.05110482254602263,
+  "oos_recall": 0.888888888888889
+ },
+ {
+  "fraction": 1.0,
+  "examples": 398,
+  "in_scope_accuracy": 0.7243434343434344,
+  "std": 0.04737169128272944,
+  "oos_recall": 0.8844444444444445
+ }
+]
